@@ -1,0 +1,16 @@
+# Secretos y datos: nunca al repositorio
+.env
+.env.*
+!.env.example
+/storage/*
+!/storage/.gitkeep
+
+# Dependencias (se instalan en el servidor con composer install)
+/vendor/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

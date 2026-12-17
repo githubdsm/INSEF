@@ -1,0 +1,16 @@
+/* Impresión / Guardar como PDF: conserva filtros y fecha de generación. */
+@page{size:letter landscape;margin:12mm}
+:root{color-scheme:light}
+body{background:#fff;color:#000;font-size:11pt}
+.top .sync,nav,.fb,.tbar,.toast,.tabs,.more,.btn,.link{display:none!important}
+.top{border:0;padding:0 0 6px}
+.printhead{display:block!important;border-bottom:2px solid #c8102e;margin:0 0 12px;padding-bottom:8px;font-size:10pt;color:#333}
+.printhead b{font-size:12pt;color:#000}
+main{padding:0;max-width:none}
+.card,.kpi{break-inside:avoid;border-color:#ccc}
+.kpi.hi{background:#fff;color:#000;border:2px solid #c8102e}.kpi.hi .l,.kpi.hi .u{color:#333}
+.grid,.mods,.k5{gap:8px}
+.bar .t,.cc{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar.sel{background:none}
+table{font-size:9pt}
+.stack thead{display:table-header-group!important}

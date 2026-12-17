@@ -1,0 +1,25 @@
+# Agregar DENTRO del <VirtualHost *:443> de www.amecah.com.mx
+# Requiere: a2enmod headers alias  ·  después: apachectl configtest && systemctl reload apache2
+
+Alias /INSEF /var/www/insef/public
+
+<Directory /var/www/insef/public>
+    Options -Indexes -FollowSymLinks
+    AllowOverride None
+    Require all granted
+    DirectoryIndex index.php
+</Directory>
+
+<Location /INSEF>
+    Header always set X-Robots-Tag "noindex, nofollow"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "same-origin"
+</Location>
+
+# Los archivos JS/CSS se revalidan en cada visita para que una actualización del código se vea de inmediato.
+<LocationMatch "^/INSEF/assets/">
+    Header set Cache-Control "no-cache"
+</LocationMatch>
+
+# Nada fuera de public/ se publica: /var/www/insef/{src,config,bin,storage,vendor,tests,docs,.env}
