@@ -1,0 +1,29 @@
+{
+    "name": "githubdsm/insef",
+    "description": "Sistema de Inteligencia Comercial — Seguros y Financiamiento",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-fileinfo": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-xmlreader": "*",
+        "ext-zip": "*",
+        "openspout/openspout": "^4.28"
+    },
+    "autoload": {
+        "psr-4": {
+            "Insef\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "platform": {
+            "php": "8.3.6"
+        }
+    }
+}
